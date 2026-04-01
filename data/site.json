@@ -1,0 +1,167 @@
+{
+  "site": {
+    "name": "Warung Kopi Senja",
+    "tagline": "Rasakan Kehangatan di Setiap Tegukan",
+    "description": "Kami menyajikan kopi pilihan terbaik dari pegunungan Jawa dengan suasana hangat dan nyaman. Setiap cangkir dibuat dengan penuh cinta untuk Anda.",
+    "logo": "/images/logo.png",
+    "favicon": "/favicon.ico",
+    "language": "id",
+    "currency": "Rp",
+    "whatsapp": "6281234567890",
+    "whatsappMessage": "Halo! Saya ingin tahu lebih lanjut tentang Warung Kopi Senja.",
+    "email": "hello@warungkopisenja.id",
+    "address": "Jl. Sudirman No. 12, Bandung, Jawa Barat",
+    "maps": "https://maps.google.com/?q=-6.921,107.607",
+    "instagram": "warungkopisenja",
+    "facebook": "warungkopisenja",
+    "tiktok": "warungkopisenja"
+  },
+  "theme": {
+    "primaryColor": "#B45309",
+    "primaryLight": "#FEF3C7",
+    "primaryMid": "#F59E0B",
+    "primaryDark": "#78350F",
+    "accentColor": "#059669",
+    "bgColor": "#FFFBF5",
+    "textColor": "#1C1917",
+    "textMuted": "#78716C"
+  },
+  "hero": {
+    "headline": "Kopi Terbaik,",
+    "headlineAccent": "Momen Terbaik.",
+    "subheadline": "Nikmati cita rasa kopi single origin pilihan dari petani lokal terbaik Indonesia, disajikan dengan teknik barista profesional.",
+    "ctaPrimary": "Pesan Sekarang",
+    "ctaSecondary": "Lihat Menu",
+    "heroImage": "/images/hero.jpg",
+    "badges": ["100% Arabika", "Petani Lokal", "Halal"]
+  },
+  "about": {
+    "show": true,
+    "title": "Cerita di Balik Setiap Cangkir",
+    "body": "Berdiri sejak 2018, Warung Kopi Senja lahir dari kecintaan mendalam terhadap kopi Indonesia. Kami percaya bahwa secangkir kopi yang baik bukan sekadar minuman — ia adalah pengalaman, percakapan, dan kenangan.",
+    "image": "/images/about.jpg",
+    "stats": [
+      { "value": "5+", "label": "Tahun Pengalaman" },
+      { "value": "10K+", "label": "Pelanggan Puas" },
+      { "value": "20+", "label": "Varian Kopi" },
+      { "value": "4.9★", "label": "Rating Google" }
+    ]
+  },
+  "products": {
+    "show": true,
+    "title": "Menu Unggulan",
+    "subtitle": "Pilihan terbaik yang selalu jadi favorit pelanggan kami",
+    "items": [
+      {
+        "id": "1",
+        "name": "Kopi Senja Signature",
+        "description": "Blend spesial arabika Gayo & Flores dengan notes coklat dan karamel.",
+        "price": "35.000",
+        "image": "/images/product1.jpg",
+        "badge": "Terlaris"
+      },
+      {
+        "id": "2",
+        "name": "Cold Brew Mangga",
+        "description": "Cold brew 18 jam dengan infus mangga harum segar dari Indramayu.",
+        "price": "42.000",
+        "image": "/images/product2.jpg",
+        "badge": "Baru"
+      },
+      {
+        "id": "3",
+        "name": "Cappuccino Klasik",
+        "description": "Espresso double shot dengan susu steam lembut dan foam sempurna.",
+        "price": "32.000",
+        "image": "/images/product3.jpg",
+        "badge": ""
+      },
+      {
+        "id": "4",
+        "name": "Kopi Tubruk Jawa",
+        "description": "Resep turun-temurun kopi hitam khas Jawa dengan gula batu.",
+        "price": "18.000",
+        "image": "/images/product4.jpg",
+        "badge": "Favorit"
+      }
+    ]
+  },
+  "features": {
+    "show": true,
+    "title": "Kenapa Pilih Kami?",
+    "items": [
+      {
+        "icon": "leaf",
+        "title": "Bahan Premium",
+        "description": "Biji kopi dipilih langsung dari petani terpercaya di seluruh Nusantara."
+      },
+      {
+        "icon": "zap",
+        "title": "Proses Cepat",
+        "description": "Pesanan siap dalam 10 menit. Layanan cepat tanpa mengorbankan kualitas."
+      },
+      {
+        "icon": "shield",
+        "title": "Halal & Higienis",
+        "description": "Bersertifikat halal MUI dan selalu menjaga standar kebersihan tertinggi."
+      },
+      {
+        "icon": "heart",
+        "title": "Dibuat dengan Cinta",
+        "description": "Setiap cangkir diracik oleh barista berpengalaman dengan penuh dedikasi."
+      }
+    ]
+  },
+  "testimonials": {
+    "show": true,
+    "title": "Kata Mereka",
+    "items": [
+      {
+        "name": "Rina Kusuma",
+        "role": "Pelanggan Setia",
+        "avatar": "",
+        "text": "Kopi terenak di Bandung! Suasananya juga sangat nyaman. Saya selalu balik lagi setiap minggu.",
+        "rating": 5
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Food Blogger",
+        "avatar": "",
+        "text": "Signature blend-nya luar biasa. Bisa merasakan kualitas biji kopinya dari aroma sampai after-taste.",
+        "rating": 5
+      },
+      {
+        "name": "Sari Dewi",
+        "role": "Mahasiswi",
+        "avatar": "",
+        "text": "Harga terjangkau, rasa premium. Jadi tempat nongkrong favorit saya dan teman-teman kampus.",
+        "rating": 5
+      }
+    ]
+  },
+  "gallery": {
+    "show": true,
+    "title": "Galeri",
+    "images": [
+      "/images/gallery1.jpg",
+      "/images/gallery2.jpg",
+      "/images/gallery3.jpg",
+      "/images/gallery4.jpg",
+      "/images/gallery5.jpg",
+      "/images/gallery6.jpg"
+    ]
+  },
+  "contact": {
+    "show": true,
+    "title": "Hubungi Kami",
+    "subtitle": "Siap membantu Anda setiap hari",
+    "hours": [
+      { "day": "Senin – Jumat", "time": "07.00 – 22.00" },
+      { "day": "Sabtu – Minggu", "time": "08.00 – 23.00" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2024 Warung Kopi Senja. All rights reserved.",
+    "tagline": "Dibuat dengan ☕ dan cinta di Bandung"
+  }
+}
